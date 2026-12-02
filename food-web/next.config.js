@@ -1,5 +1,8 @@
 /** @type {import('next').NextConfig} */
 
+// GitHub: https://github.com/hadishanivar
+// توسعه‌دهنده: هادی شنیور
+
 // eslint-disable-next-line @typescript-eslint/no-var-requires
 const path = require("path");
 
@@ -21,6 +24,9 @@ const withPWA = require("@ducanh2912/next-pwa").default({
   aggressiveFrontEndNavCaching: true,
   reloadOnOnline: true,
   register: true,
+  skipWaiting: true,
+  clientsClaim: true,
+  cleanupOutdatedCaches: true,
   scope: "/src",
   sw: "service-worker.js",
 });

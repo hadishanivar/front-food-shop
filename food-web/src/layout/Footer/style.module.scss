@@ -13,12 +13,29 @@
     justify-content: center;
   }
   & .credit {
-    padding: 2.5rem 1rem;
+    padding: 2.5rem 1rem 1rem;
     color: variables.$white;
     font-weight: normal;
     font-size: 2rem;
-    & span {
+    & a {
       color: variables.$medium-light-red;
+      font-weight: 700;
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+  & .github {
+    padding: 0 1rem 2.5rem;
+    font-size: 1.6rem;
+    & a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8rem;
+      color: variables.$white;
+      &:hover {
+        color: variables.$medium-light-red;
+      }
     }
   }
 }
