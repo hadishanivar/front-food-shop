@@ -22,6 +22,7 @@
     "react-dom": "18.2.0",
     "react-icons": "^4.8.0",
     "sass": "^1.59.3",
+    "sharp": "^0.35.6",
     "typescript": "4.9.5"
   },
   "devDependencies": {

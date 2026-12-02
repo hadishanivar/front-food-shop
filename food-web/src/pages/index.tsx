@@ -26,11 +26,18 @@ export default function Home({
     <>
       <Head>
         <meta charSet="UTF-8" />
-        <meta name="description" content="Food Restaurant Website" />
-        <meta name="keywords" content="Food Website" />
+        <meta
+          name="description"
+          content="رستوران آنلاین غذا؛ سفارش بهترین پیتزا، برگر، سوشی و غذاهای تازه با ارسال سریع"
+        />
+        <meta
+          name="keywords"
+          content="رستوران, سفارش غذا, فست فود, پیتزا, برگر, سوشی, ارسال غذا"
+        />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#000" />
-        <title>Food Restaurant Website</title>
+        <meta name="language" content="fa" />
+        <title>رستوران غذا | سفارش آنلاین غذا</title>
         <link rel="manifest" href="/manifest.json" />
         <link rel="icon" href="icons/foodicon.ico" />
         <link

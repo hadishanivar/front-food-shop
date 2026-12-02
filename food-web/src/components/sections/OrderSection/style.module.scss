@@ -29,17 +29,38 @@
       display: flex;
       justify-content: space-between;
       flex-wrap: wrap;
+      gap: 1.5rem;
+      & label {
+        flex: 1 1 45%;
+        @media (max-width: 480px) {
+          flex-basis: 100%;
+        }
+      }
+    }
+    & label {
+      display: block;
+      & > span {
+        display: block;
+        font-size: 1.5rem;
+        color: variables.$dark-chacoal;
+        margin-bottom: 0.5rem;
+        font-weight: 600;
+      }
+    }
+    & .fullLabel {
+      margin-top: 1.5rem;
     }
     & .inputBox input,
     textarea {
       padding: 1rem;
-      margin: 1rem 0;
+      margin: 0;
       font-size: 1.7rem;
       color: variables.$dark-chacoal;
       text-transform: none;
       border: 0.1rem solid variables.$second-black-opacity;
       border-radius: 0.5rem;
-      width: 45%;
+      width: 100%;
+      background: variables.$white;
       @media (max-width: 480px) {
         width: 100%;
       }
@@ -47,7 +68,17 @@
         width: 100%;
         resize: none;
         height: 15rem;
+        margin-top: 0;
       }
+    }
+    & .successMessage {
+      margin-top: 1.5rem;
+      padding: 1rem 1.5rem;
+      border-radius: 0.5rem;
+      background: #e8f8ee;
+      color: #1c7c3c;
+      font-size: 1.6rem;
+      border: 0.1rem solid #b7e4c7;
     }
   }
 }

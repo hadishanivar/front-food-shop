@@ -4,7 +4,8 @@
   display: flex;
   position: fixed;
   top: -120%;
-  right: 2rem;
+  left: 2rem;
+  right: auto;
   padding: 0.8rem 1.5rem;
   font-size: 4rem;
   background: variables.$medium-light-red;
