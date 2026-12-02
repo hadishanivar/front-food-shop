@@ -38,35 +38,35 @@
 
 ### نمای کامل صفحه
 
-![نمای کامل صفحه](../docs/screenshots/00-full-page.jpg)
+<img src="../docs/screenshots/00-full-page.jpg" alt="نمای کامل صفحه" width="760" />
 
 ### صفحه‌ی اصلی (Hero)
 
-![صفحه اصلی](../docs/screenshots/01-home.jpg)
+<img src="../docs/screenshots/01-home.jpg" alt="صفحه اصلی" width="760" />
 
 ### تخصص ما
 
-![تخصص ما](../docs/screenshots/02-speciality.jpg)
+<img src="../docs/screenshots/02-speciality.jpg" alt="تخصص ما" width="760" />
 
 ### محبوب‌ترین غذاها
 
-![محبوب‌ترین غذاها](../docs/screenshots/03-popular.jpg)
+<img src="../docs/screenshots/03-popular.jpg" alt="محبوب‌ترین غذاها" width="760" />
 
 ### گالری غذاها
 
-![گالری غذاها](../docs/screenshots/04-gallery.jpg)
+<img src="../docs/screenshots/04-gallery.jpg" alt="گالری غذاها" width="760" />
 
 ### نظرات مشتریان
 
-![نظرات مشتریان](../docs/screenshots/05-reviews.jpg)
+<img src="../docs/screenshots/05-reviews.jpg" alt="نظرات مشتریان" width="760" />
 
 ### فرم سفارش
 
-![فرم سفارش](../docs/screenshots/06-order.jpg)
+<img src="../docs/screenshots/06-order.jpg" alt="فرم سفارش" width="760" />
 
 ### فوتر و شناسه‌ی گیت‌هاب
 
-![فوتر](../docs/screenshots/07-footer.jpg)
+<img src="../docs/screenshots/07-footer.jpg" alt="فوتر" width="760" />
 
 ### نمای موبایل
 
