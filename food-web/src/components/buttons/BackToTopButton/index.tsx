@@ -34,7 +34,7 @@ export default function BackToTopButton() {
         className={`${styles.scrollTop}`}
         ref={scrollTopButtonRef}
         onClick={handleScrollTop}
-        aria-label="home"
+        aria-label="بازگشت به بالا"
       >
         <FaAngleUp />
       </a>

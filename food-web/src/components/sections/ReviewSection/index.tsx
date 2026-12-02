@@ -1,9 +1,7 @@
 import React from "react";
-import Image from "next/image";
 import styles from "./style.module.scss";
 import { FaStar, FaRegStar } from "react-icons/fa";
-import { useNextSanityImage } from "next-sanity-image";
-import { client } from "@/lib/sanity";
+import CmsImage from "@/components/CmsImage";
 import { Review as ReviewComponent } from "@/types/sections/review";
 
 interface ReviewProps {
@@ -14,18 +12,18 @@ export default function ReviewSection({ review }: ReviewProps) {
   return (
     <section className={styles.review} id="review">
       <h1 className={styles.heading}>
-        our customers <span>reviews</span>
+        نظرات <span>مشتریان</span>
       </h1>
       <div className={styles.boxContainer}>
         {review.map((item: ReviewComponent) => (
           <article key={item._id} className={styles.box}>
             {item.image && (
-              <Image
+              <CmsImage
                 className={styles.image}
-                // eslint-disable-next-line react-hooks/rules-of-hooks
-                {...useNextSanityImage(client, item.image.asset._ref)}
+                image={item.image}
                 alt={item.image.alt}
-                priority={false}
+                width={140}
+                height={140}
               />
             )}
             <h2>{item.title}</h2>

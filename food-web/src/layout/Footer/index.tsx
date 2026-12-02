@@ -17,7 +17,7 @@ export default function Footer({ footer }: FooterProps) {
       </div>
 
       <h1 className={styles.credit}>
-        created by <span> lipeh fama </span> | all rights reserved!
+        ساخته شده توسط <span> لیپه فاما </span> | تمامی حقوق محفوظ است!
       </h1>
     </footer>
   );

@@ -1,9 +1,7 @@
 import React from "react";
-import Image from "next/image";
 import styles from "./style.module.scss";
 import ButtonComponent from "@/components/buttons/ButtonSections";
-import { useNextSanityImage } from "next-sanity-image";
-import { client } from "@/lib/sanity";
+import CmsImage from "@/components/CmsImage";
 import { Gallery as GalleryComponent } from "@/types/sections/gallery";
 
 interface GalleryProps {
@@ -14,24 +12,24 @@ export default function GallerySection({ gallery }: GalleryProps) {
   return (
     <section className={styles.gallery} id="gallery">
       <h1 className={styles.heading}>
-        Our food <span>gallery</span>
+        گالری <span>غذاهای ما</span>
       </h1>
       <div className={styles.boxContainer}>
         {gallery.map((item: GalleryComponent) => (
           <article key={item._id} className={styles.box}>
             {item.image && (
-              <Image
+              <CmsImage
                 className={styles.image}
-                // eslint-disable-next-line react-hooks/rules-of-hooks
-                {...useNextSanityImage(client, item.image.asset._ref)}
+                image={item.image}
                 alt={item.image.alt}
-                priority={false}
+                fill
+                sizes="(max-width: 991px) 100vw, 33vw"
               />
             )}
             <div className={styles.content}>
               <h2>{item.title}</h2>
               <p>{item.description}</p>
-              <ButtonComponent>Order Now</ButtonComponent>
+              <ButtonComponent>سفارش بده</ButtonComponent>
             </div>
           </article>
         ))}

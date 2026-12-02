@@ -1,5 +1,15 @@
 @use "variables";
 
+@font-face {
+  font-family: "Vazirmatn";
+  src:
+    url("/fonts/vazirmatn/Vazirmatn.ttf") format("truetype-variations"),
+    url("/fonts/vazirmatn/Vazirmatn.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 * {
   font-family: variables.$font-family;
   box-sizing: border-box;
@@ -8,7 +18,6 @@
   outline: none;
   border: none;
   text-decoration: none;
-  text-transform: capitalize;
   transition: all 0.2s linear;
   &::selection {
     background: variables.$medium-light-red;
@@ -21,6 +30,7 @@ html {
   overflow-x: hidden;
   scroll-behavior: smooth;
   scroll-padding-top: 6rem;
+  direction: rtl;
   @media screen and (max-width: 991px) {
     font-size: 55%;
   }
@@ -31,6 +41,8 @@ html {
 
 body {
   background-color: variables.$earthborn-bugle;
+  direction: rtl;
+  text-align: right;
 }
 
 section {

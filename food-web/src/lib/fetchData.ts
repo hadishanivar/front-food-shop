@@ -1,8 +1,15 @@
-import { client } from "@/lib/sanity";
+import { client, isSanityConfigured } from "@/lib/sanity";
+import { demoProps } from "@/lib/demoData";
 import { Props } from "@/types";
 import { GetStaticProps } from "next";
 
 export const getStaticProps: GetStaticProps<Props> = async () => {
+  if (!isSanityConfigured) {
+    return {
+      props: demoProps,
+    };
+  }
+
   const header = await client.fetch(
     `*[_type == "header"] | order(_createdAt asc)`,
   );

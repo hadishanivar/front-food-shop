@@ -1,10 +1,8 @@
 import React from "react";
-import Image from "next/image";
 import styles from "./style.module.scss";
 import { FaStar, FaRegStar } from "react-icons/fa";
 import ButtonComponent from "@/components/buttons/ButtonSections";
-import { useNextSanityImage } from "next-sanity-image";
-import { client } from "@/lib/sanity";
+import CmsImage from "@/components/CmsImage";
 import { Popular as PopularComponent } from "@/types/sections/popular";
 
 interface PopularProps {
@@ -15,19 +13,20 @@ export default function PopularSection({ popular }: PopularProps) {
   return (
     <section className={styles.popular} id="popular">
       <h1 className={styles.heading}>
-        most <span>popular</span> foods
+        محبوب‌ترین <span>غذاها</span>
       </h1>
       <div className={styles.boxContainer}>
         {popular.map((item: PopularComponent) => (
           <article key={item._id} className={styles.box}>
             <span className={styles.price}>{item.span}</span>
             {item.image && (
-              <Image
+              <CmsImage
                 className={styles.image}
-                // eslint-disable-next-line react-hooks/rules-of-hooks
-                {...useNextSanityImage(client, item.image.asset._ref)}
+                image={item.image}
                 alt={item.image.alt}
-                priority={false}
+                width={600}
+                height={450}
+                sizes="(max-width: 991px) 100vw, 33vw"
               />
             )}
             <h2>{item.title}</h2>
@@ -39,7 +38,7 @@ export default function PopularSection({ popular }: PopularProps) {
               <FaStar></FaStar>
               <FaRegStar></FaRegStar>
             </div>
-            <ButtonComponent>Order Now</ButtonComponent>
+            <ButtonComponent>سفارش بده</ButtonComponent>
           </article>
         ))}
       </div>

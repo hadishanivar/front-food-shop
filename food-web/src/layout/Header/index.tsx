@@ -17,7 +17,7 @@ export default function Header({ header }: HeaderProps) {
     <header className={styles.header}>
       <Link href="#" className={styles.logo}>
         <FaUtensils></FaUtensils>
-        Food
+        رستوران غذا
       </Link>
 
       <div className={styles.menuBar} onClick={toggleNavbar}>
